@@ -1,0 +1,560 @@
+/* =========================
+   1. General Settings
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f8f3;
+    color: #193d38;
+}
+
+a {
+    text-decoration: none;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+.section {
+    padding: 90px 8%;
+}
+
+
+/* =========================
+   2. Navbar
+========================= */
+
+.navbar {
+    width: 100%;
+    height: 85px;
+    padding: 0 8%;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #ffffff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color:  #173f39;
+  white-space: nowrap;
+}
+
+.brand-icon {
+  font-size: 30px;
+  color:  #173f39;
+}
+
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.3;
+}
+
+.brand-text strong {
+  font-size: 26px;
+}
+
+.brand-text small {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  color: #2b9b88;
+}
+
+.navbar nav {
+    display: flex;
+    gap: 35px;
+}
+
+.navbar nav a {
+    color: #555;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active {
+    color: #269b88;
+}
+
+.nav-btn {
+    padding: 12px 22px;
+    background-color: #1c6559;
+    color: white;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.nav-btn:hover {
+    background-color: #269b88;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   3. Hero Section
+========================= */
+
+.hero {
+    height: 650px;
+    position: relative;
+
+    background-image: url("https://images.unsplash.com/photo-1464822759023-fed622ff2c3b?w=1800");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 10%;
+    color: white;
+}
+
+.hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        90deg,
+        rgba(9, 39, 34, 0.85),
+        rgba(9, 39, 34, 0.15)
+    );
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 650px;
+}
+
+.hero-label {
+    color: #8de1cd;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    font-size: clamp(38px, 5vw, 65px);
+    line-height: 1.2;
+    margin: 22px 0;
+}
+
+.hero h1 span {
+    color: #79d9c0;
+}
+
+.hero p {
+    font-size: 15px;
+    line-height: 1.9;
+    color: #e2e9e5;
+    max-width: 520px;
+    margin-bottom: 30px;
+}
+
+.primary-btn {
+    display: inline-block;
+    background-color: #2caa91;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 30px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.primary-btn:hover {
+    background-color: #ffffff;
+    color: #1c6559;
+    transform: translateY(-4px);
+}
+
+.hero-location {
+    position: absolute;
+    z-index: 2;
+    bottom: 35px;
+    right: 8%;
+    font-size: 14px;
+    color: white;
+}
+
+
+/* =========================
+   4. Section Heading
+========================= */
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.subtitle {
+    color: #2caa91;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.section-heading h2 {
+    font-size: 34px;
+    margin: 12px 0;
+    color: #173f39;
+}
+
+.section-heading p {
+    color: #888;
+    font-size: 14px;
+}
+
+
+/* =========================
+   5. About Section
+========================= */
+
+.about-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image {
+    height: 430px;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+.about-image img {
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.about-image:hover img {
+    transform: scale(1.06);
+}
+
+.about-text h3 {
+    font-size: 27px;
+    margin-bottom: 20px;
+}
+
+.about-text p {
+    color: #777;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 15px;
+}
+
+.stats {
+    display: flex;
+    gap: 30px;
+    margin-top: 30px;
+    flex-wrap: wrap;
+}
+
+.stat-item h3 {
+    color: #259c86;
+    font-size: 22px;
+}
+
+.stat-item span {
+    color: #888;
+    font-size: 11px;
+}
+
+
+/* =========================
+   6. Gallery Section
+========================= */
+
+.gallery {
+    background-color: #eef4ef;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 230px;
+    gap: 18px;
+}
+
+.gallery-item {
+    position: relative;
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+.gallery-item.large {
+    grid-row: span 2;
+}
+
+.gallery-item img {
+    height: 100%;
+    object-fit: cover;
+    transition: 0.5s;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+.gallery-caption {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    padding: 25px 15px 15px;
+
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+
+    background: linear-gradient(
+        transparent,
+        rgba(0, 0, 0, 0.75)
+    );
+}
+
+
+
+/* =========================
+   8. Travel Information
+========================= */
+
+.travel-info {
+    background-color: #eaf2ed;
+}
+
+.travel-info-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: center;
+}
+
+.travel-info-text h2 {
+    font-size: 35px;
+    margin: 18px 0;
+    line-height: 1.4;
+}
+
+.travel-info-text p {
+    color: #777;
+    font-size: 14px;
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.info-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info-card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 14px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+    transition: 0.3s;
+}
+
+.info-card:hover {
+    transform: translateX(8px);
+}
+
+.info-card > span {
+    font-size: 28px;
+}
+
+.info-card h4 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.info-card p {
+    color: #888;
+    font-size: 12px;
+}
+
+
+/* =========================
+   9. Footer
+========================= */
+
+.footer {
+    background-color: #153e38;
+    padding: 55px 8% 20px;
+    text-align: center;
+    color: white;
+}
+
+.footer .logo {
+    color: white;
+}
+
+.footer p {
+    color: #b9ccc6;
+    font-size: 13px;
+    margin: 15px 0 25px;
+}
+
+.footer-links {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 30px;
+}
+
+.footer-links a {
+    color: #d3e1dc;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #68d6b9;
+}
+
+.copyright {
+    border-top: 1px solid rgba(255,255,255,0.15);
+    padding-top: 20px;
+    color: #9bb5ad;
+    font-size: 11px;
+}
+
+
+/* =========================
+   10. Responsive Design
+========================= */
+
+@media (max-width: 992px) {
+
+    .section {
+        padding: 70px 5%;
+    }
+
+    .navbar {
+        padding: 0 5%;
+    }
+
+    .about-container,
+    .travel-info-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .activities-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    .navbar {
+        height: auto;
+        min-height: 80px;
+        padding: 18px 5%;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    .navbar nav {
+        width: 100%;
+        justify-content: center;
+        gap: 20px;
+        order: 3;
+    }
+
+    .navbar nav a {
+        font-size: 12px;
+    }
+
+    .nav-btn {
+        font-size: 11px;
+        padding: 10px 15px;
+    }
+
+    .hero {
+        height: 550px;
+        padding: 0 6%;
+    }
+
+    .hero h1 {
+        font-size: 39px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .hero-location {
+        right: 6%;
+        font-size: 12px;
+    }
+
+    .section {
+        padding: 60px 6%;
+    }
+
+    .section-heading h2 {
+        font-size: 26px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .stats {
+        gap: 20px;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 230px;
+    }
+
+    .gallery-item.large {
+        grid-row: span 1;
+    }
+
+    .activities-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .travel-info-text h2 {
+        font-size: 28px;
+    }
+
+    .footer-links {
+        gap: 15px;
+    }
+}
